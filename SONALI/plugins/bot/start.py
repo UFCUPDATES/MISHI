@@ -29,13 +29,13 @@ from strings import get_string
 #--------------------------
 
 NEXI_VID = [
-"https://files.catbox.moe/sgz66r.mp4",
-"https://files.catbox.moe/tkv4sf.mp4",
-"https://files.catbox.moe/tdblqo.mp4",
-"https://files.catbox.moe/sgz66r.mp4",
-"https://files.catbox.moe/y8u0jn.mp4",
-"https://files.catbox.moe/sgz66r.mp4",
-"https://files.catbox.moe/tkv4sf.mp4",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
 
 ]
 
