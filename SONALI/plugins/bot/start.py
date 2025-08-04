@@ -29,13 +29,13 @@ from strings import get_string
 #--------------------------
 
 NEXI_VID = [
-"",
-"",
-"",
-"",
-"",
-"",
-"",
+"https://telegra.ph/file/1a3c152717eb9d2e94dc2.mp4",
+"https://telegra.ph/file/1a3c152717eb9d2e94dc2.mp4",
+"https://telegra.ph/file/1a3c152717eb9d2e94dc2.mp4",
+"https://telegra.ph/file/1a3c152717eb9d2e94dc2.mp4",
+"https://telegra.ph/file/1a3c152717eb9d2e94dc2.mp4",
+"https://telegra.ph/file/1a3c152717eb9d2e94dc2.mp4",
+"https://telegra.ph/file/1a3c152717eb9d2e94dc2.mp4",
 
 ]
 
